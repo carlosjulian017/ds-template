@@ -1,10 +1,10 @@
 [project]
 name = "plantilla-ds"
 version = "0.1.0"
-description = "Add your description here"
+description = "Template for ds projects"
 readme = "README.md"
 authors = [
-    { name = "Julian", email = "carlosjuliancorderoguevara@gmail.com" }
+    { name = "Julian", email = "372054487+carlosjulian017@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
