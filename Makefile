@@ -1,6 +1,6 @@
 .PHONY: setup test
 setup:
 	uv sync
-	pre-commit installed at .git/hooks/pre-commit
+	uv run pre-commit install
 test:
 	uv run pytest
