@@ -1,8 +1,6 @@
-def average_ticket(sales=None):
-    if sales == None:
-        sales = []
-    elif type(sales) == int:
-        sales = [sales]
+def average_ticket(sales: list[float]) -> float:
+    if len(sales) == 0:
+        raise ValueError("The list can't be empty")
     total = sum(sales)
     count = len(sales)
     return total / count
