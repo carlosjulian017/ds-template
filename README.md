@@ -1,15 +1,22 @@
-# Data Science Projects Template
-Use this repository when you want to start a new ds project, with a clear and simple structure and the essential python libraries
-## Folder Structure
- - data: data used in the project, data is empty because the data isn't loaded to the remote repository it will be used only in the local one
- - data/raw: raw data
- - data/processed: data used to build project's notebooks
- - notebooks: Notebooks and more code
- - tests: code used to test an appropriate working
- - src: functions and different reusable code
-## Repository Kick-off
- - ```git clone https://github.com/carlosjulian017/ds-template && cd ds-template```
- - ```make setup && make test```
+# Data Science Project Template
+A simple starting point for data science projects, with a clear folder structure and the essential Python libraries.
+
+## Folder structure
+- `data/raw`: original data. Never modify these files.
+- `data/processed`: clean data, ready for analysis.
+- `notebooks`: exploration and analysis.
+- `src`: reusable functions.
+- `tests`: tests that check the code works.
+
+## Getting started
+```bash
+git clone https://github.com/carlosjulian017/ds-template
+cd ds-template
+make setup
+make test
+```
+
+`make setup` creates the environment and turns on the pre-commit checks.
+
 ## Data
- - put your raw data inside the data/raw folder and don't modify any file
- - all your data modifications will go inside the data/processed folder
+The `data` folders are empty because data is not uploaded to GitHub. Put your files in `data/raw`.
