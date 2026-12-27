@@ -1,4 +1,4 @@
-.PHONY: setup, test
+.PHONY: setup test
 setup:
 	uv sync
 test:
