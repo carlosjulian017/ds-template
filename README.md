@@ -9,8 +9,8 @@ Use this repository when you want to start a new ds project, with a clear and si
  - src: functions and different reusable code
 ## Repository Kick-off
  - ```git clone https://github.com/carlosjulian017/plantilla-ds && cd plantilla-ds```
- - ```uv sync```
+ - ```make setup```
+ - ```make test```
 ## Data
  - put your raw data inside the data/raw folder and don't modify any file
  - all your data modifications will go inside the data/processed folder
-
