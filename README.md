@@ -1,5 +1,5 @@
 # Data Science Projects Template
-Use this repository when you want to start a new ds project, with a clear and simple structure and the esssential python libraries
+Use this repository when you want to start a new ds project, with a clear and simple structure and the essential python libraries
 ## Folder Structure
  - data: data used in the project, data is empty because the data isn't loaded to the remote repository it will be used only in the local one
  - data/raw: raw data
