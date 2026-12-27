@@ -8,7 +8,7 @@ Use this repository when you want to start a new ds project, with a clear and si
  - tests: code used to test an appropriate working
  - src: functions and different reusable code
 ## Repository Kick-off
- - ```git clone https://github.com/carlosjulian017/plantilla-ds && cd plantilla-ds```
+ - ```git clone https://github.com/carlosjulian017/ds-template && cd ds-template```
  - ```make setup && make test```
 ## Data
  - put your raw data inside the data/raw folder and don't modify any file

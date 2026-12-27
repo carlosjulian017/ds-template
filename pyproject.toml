@@ -1,5 +1,5 @@
 [project]
-name = "plantilla-ds"
+name = "ds-template"
 version = "0.1.0"
 description = "Template for ds projects"
 readme = "README.md"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-plantilla-ds = "plantilla_ds:main"
+ds-template = "ds_template:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
