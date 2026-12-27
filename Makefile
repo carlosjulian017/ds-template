@@ -3,4 +3,3 @@ setup:
 	uv sync
 test:
 	uv run pytest
-
